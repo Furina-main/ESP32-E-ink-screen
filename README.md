@@ -53,8 +53,12 @@ GPIO 7 (IO7)	    外挂 SPI Flash	CS / CSB	Flash 片选（低电平有效）
 
 <img width="1920" height="1080" alt="微信图片_20261118192647_85_77" src="https://github.com/user-attachments/assets/f938cabe-5b21-4635-8c15-dc4e11c9668e" />
 <img width="1920" height="1080" alt="微信图片_20261118192654_86_77" src="https://github.com/user-attachments/assets/0ef50225-e816-4afe-91ab-5a9fa0956b76" />
-<img width="2542" height="1247" alt="image" src="https://github.com/user-attachments/assets/f2c34626-5158-4458-9b5a-9b693bf2ef94" />
-<img width="2546" height="1233" alt="image" src="https://github.com/user-attachments/assets/dfd58682-f25b-4db6-9ef8-cb585a2a9020" />
+<img width="2557" height="1315" alt="image" src="https://github.com/user-attachments/assets/2c71a266-8271-4df5-aae4-4fc04d777613" />
+<img width="2552" height="1046" alt="image" src="https://github.com/user-attachments/assets/d052ab37-2292-4706-ac9a-c2a37bf85494" />
+<img width="2557" height="1272" alt="image" src="https://github.com/user-attachments/assets/395349f9-e86b-43a5-a5b7-cfbe7fd82fff" />
+
+
+
 
 
 
