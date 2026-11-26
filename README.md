@@ -2,6 +2,8 @@
 专门为华为墨水屏做到一个徽章，包含外壳3df文件，使用的是micropython固件，或者可以选择我提供的BIN文件，bin固件烧录后比起Python速度快10倍以上
 
 固件下载地址https://www.micropython.org/download/LOLIN_C3_MINI/
+
+
 Flash Download Tool下载地址https://www.espressif.com.cn/zh-hans/tools-type/flash-download-tools配合bin文件一起使用
 
 
