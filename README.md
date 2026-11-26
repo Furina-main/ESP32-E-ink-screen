@@ -1,5 +1,5 @@
 # ESP32---
-专门为华为墨水屏做到一个徽章，包含外壳3df文件，使用的是micropython固件，或者可以选择我提供的BIN文件，bin固件烧录后比起Python速度快10倍以上
+专门为华为墨水屏做到一个徽章，包含外壳3df文件，使用的是micropython固件，或者可以选择我提供的BIN文件，bin固件烧录后比起Python速度快10倍以上，另外同时支持A0和A1固件
 
 固件下载地址https://www.micropython.org/download/LOLIN_C3_MINI/
 
