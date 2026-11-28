@@ -1,5 +1,5 @@
 # 内容预览与引脚定义
-专门为华为墨水屏做到一个徽章，包含外壳3df文件，使用的是micropython固件，或者可以选择我提供的BIN文件，bin固件烧录后比起Python速度快10倍以上，另外同时支持A0和A1固件
+专门为华为墨水屏做到一个徽章，包含外壳3df文件，使用的是micropython固件，或者可以选择我提供的BIN文件，bin固件烧录后比起Python速度快10倍以上，另外同时支持A0和A1固件。目前ESP-IDF工程文件未上传，因为仍需优化，介绍视频可以在B站搜索UP主“我の芙宁娜”主页获取
 
 固件下载地址https://www.micropython.org/download/LOLIN_C3_MINI/
 
