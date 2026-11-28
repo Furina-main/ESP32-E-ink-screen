@@ -4,7 +4,7 @@
 固件下载地址https://www.micropython.org/download/LOLIN_C3_MINI/
 
 
-Flash Download Tool下载地址https://www.espressif.com.cn/zh-hans/tools-type/flash-download-tools配合bin文件一起使用
+Flash Download Tool下载地址https://www.espressif.com.cn/zh-hans/tools-type/flash-download-tools  配合bin文件一起使用
 
 
 代码完全开源，可以选择自己进行更改，接线图也会放在这里
