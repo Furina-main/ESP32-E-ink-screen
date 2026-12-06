@@ -11,7 +11,7 @@ Flash Download Tool下载地址https://www.espressif.com.cn/zh-hans/tools-type/f
 
 
 
-<img width="918" height="730" alt="屏幕截图 2026-11-18 192017" src="https://github.com/user-attachments/assets/6c248b88-0e12-4e3a-bb55-ae326f4fa996" />
+<img width="3560" height="2940" alt="接线图" src="https://github.com/user-attachments/assets/3a549706-2cf3-4350-976a-055be0cea19a" />
 
 
 
