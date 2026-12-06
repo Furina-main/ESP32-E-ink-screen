@@ -1,10 +1,10 @@
 # 内容预览与引脚定义
 专门为华为墨水屏做到一个徽章，包含外壳3df文件，使用的是micropython固件，或者可以选择我提供的BIN文件，bin固件烧录后比起Python速度快10倍以上，另外同时支持A0和A1固件。目前ESP-IDF工程文件未上传，因为仍需优化，介绍视频可以在B站搜索UP主“我の芙宁娜”主页获取
 
-固件下载地址https://www.micropython.org/download/LOLIN_C3_MINI/
+python固件下载地址https://www.micropython.org/download/LOLIN_C3_MINI/ 目前已不在更新
 
 
-Flash Download Tool下载地址https://www.espressif.com.cn/zh-hans/tools-type/flash-download-tools  配合bin文件一起使用
+Flash Download Tool下载地址 https://www.espressif.com.cn/zh-hans/tools-type/flash-download-tools  配合bin文件进行烧录使用
 
 
 代码完全开源，可以选择自己进行更改，接线图也会放在这里。
@@ -13,9 +13,6 @@ Flash Download Tool下载地址https://www.espressif.com.cn/zh-hans/tools-type/f
 
 <img width="3560" height="2940" alt="接线图" src="https://github.com/user-attachments/assets/3a549706-2cf3-4350-976a-055be0cea19a" />
 
-
-
-另外python代码其实很极限了，如果加功能的话可能会崩溃哦
 
 
 下附实际做好后的实际图片
