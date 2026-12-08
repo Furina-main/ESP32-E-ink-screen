@@ -10,6 +10,8 @@ Flash Download Tool下载地址 https://www.espressif.com.cn/zh-hans/tools-type/
 
 代码完全开源，可以选择自己进行更改，接线图也会放在这里。
 
+注意：ESP32C3服务器打开时需要在常驻模式点按BOOT，一次不行就在点击一次，直到亮起蓝色LED，睡眠模式需要重启一次在5S内点击BOOT唤醒服务器模式，在网页的时候30S没有操作会自动关闭服务器，节省电量
+
 
 
 <img width="3560" height="2940" alt="接线图" src="https://github.com/user-attachments/assets/3a549706-2cf3-4350-976a-055be0cea19a" />
