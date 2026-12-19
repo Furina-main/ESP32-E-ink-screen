@@ -8,16 +8,16 @@
 
 | 方式 | 特点 | 获取位置 |
 | --- | --- | --- |
-| **C / ESP-IDF（推荐）** | 网页加载、上传文件比 Python 版快约 10 倍，稳定性更高；最新为 **v5.4.0** | [Releases](https://github.com/Furina-main/ESP32-E-ink-screen/releases) |
+| **C / ESP-IDF（推荐）** | 网页加载、上传文件比 Python 版快约 10 倍，稳定性更高；最新为 **v5.4.1** | [Releases](https://github.com/Furina-main/ESP32-E-ink-screen/releases) |
 | MicroPython | 基于 MicroPython 1.24.1（LOLIN_C3_MINI 底包）运行本仓库 `ESP32 - c3/` 下的 Python 代码 | 仓库 `ESP32 - c3/` 目录，或 Release 的 `esp32-python.zip` |
 
-**最新发布 v5.4.0**（Flash / NOFlash 两个完整整包，烧录地址均为 `0x0`）：
+**最新发布 v5.4.1**（Flash / NOFlash 两个完整整包，烧录地址均为 `0x0`）：
 
-- **连上热点自动打开后台**：手机连上徽章热点后，系统会自动弹出 `http://192.168.4.1/` 后台页面（只劫持系统联网探测域名，不影响正常上网）。
-- 播放列表快速连点不再闪回；图库 / 播放列表「展开全部」按钮修复；播放列表缩略图显示不全修复；「关于」页版本号更新为 v5.4.0。
+- **修复手机连上热点后不弹强制门户验证页**：移除 v5.4.0 中会失效的 DHCP option 114，保留 DNS 劫持 + HTTP 302 兜底，并扩充探测域名白名单；手机连上徽章热点后系统会自动弹出 `http://192.168.4.1/` 后台页面（只劫持系统联网探测域名，不影响正常上网）。
+- 播放列表快速连点不再闪回；图库 / 播放列表「展开全部」按钮修复；播放列表缩略图显示不全修复；网页接口路由顺序修复；「关于」页版本号更新为 v5.4.1。
 - 板上有外挂 SPI NOR 芯片选 **Flash** 版；没焊外挂选 **NOFlash** 版（省约 36 KB Flash、约 66 KB 运行内存）。
 
-历史版本与 3D 外壳文件都在同一个 [Release](https://github.com/Furina-main/ESP32-E-ink-screen/releases) 中；仓库根目录的 `esp32c3-badge-merged.bin` 为早期 V2.0.0 合并固件备份。
+历史版本（含 v5.4.0、v5.3.5 等）与 3D 外壳文件都在同一个 [Release](https://github.com/Furina-main/ESP32-E-ink-screen/releases) 中；仓库根目录的 `esp32c3-badge-merged.bin` 为早期 V2.0.0 合并固件备份。
 
 ## 烧录
 
@@ -25,13 +25,13 @@
 2. 工具任选：
    - 网页版：<https://espressif.github.io/esptool-js/>
    - 官方 Flash Download Tool：<https://www.espressif.com.cn/zh-hans/tools-type/flash-download-tools>
-   - 命令行：`python -m esptool --chip esp32c3 -p COM3 -b 460800 write-flash 0x0 esp32c3-idf-v5.4.0-Flash.bin`
+   - 命令行：`python -m esptool --chip esp32c3 -p COM3 -b 460800 write-flash 0x0 esp32c3-idf-v5.4.1-Flash.bin`
 3. 端口注意：板子通过 ESP32-C3 自带的 USB-JTAG/串口连接电脑；如果端口列表里有多个串口，选 “USB JTAG/serial debug unit” 这一项，选成 CH340 / WebUSB 可能识别不到设备。
 4. MicroPython 版：先刷 [LOLIN_C3_MINI 的 MicroPython 1.24.1 底包](https://www.micropython.org/download/LOLIN_C3_MINI/)（该下载页已停止更新），再 `pip install mpremote`，用 mpremote 把 `ESP32 - c3/` 或 `esp32-python.zip` 里的文件上传到板子。
 
 ## 使用说明
 
-- 热点名称：**「芙宁娜的徽章」**，浏览器访问 **`http://192.168.4.1/`**（v5.4.0 起一般会自动弹出）。
+- 热点名称：**「芙宁娜的徽章」**，浏览器访问 **`http://192.168.4.1/`**（v5.4.1 起一般会自动弹出）。
 - 进入 Web 服务器模式：常驻模式下点按 BOOT 键，一次不行再按一次，直到蓝色 LED 亮起；睡眠模式下重启后在 5 秒内点按 BOOT；网页 30 秒无操作会自动关闭服务器以省电。
 - 屏幕批次支持 A0 / A1（默认 A0，可在 `www/screen_config.json` 的 `hardware.epd_revision` 中切换）；若屏幕上下错位，换另一个批次即可。
 
