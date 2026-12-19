@@ -1,33 +1,64 @@
-# 内容预览与引脚定义
-专门为华为墨水屏做到一个徽章，包含外壳3df文件，使用的是micropython固件，或者可以选择我提供的BIN文件，bin固件烧录后比起Python速度快10倍以上，另外同时支持A0和A1固件。目前ESP-IDF工程文件未上传，因为仍需优化，介绍视频可以在B站搜索UP主“我の芙宁娜”主页获取
+# ESP32-C3 四色墨水屏徽章（ESP32-E-ink-screen）
 
-python固件下载地址https://www.micropython.org/download/LOLIN_C3_MINI/ 目前已不在更新
+基于 **ESP32-C3** 的四色墨水屏电子徽章，屏幕为 **GDEY042Z98**（4.2 英寸，黑/白/红/黄四色），支持图片轮播、网页文件管理、文字画布、日历和备份恢复。硬件接线与 3D 外壳文件全部开源。
 
+> 介绍视频：B 站搜索 UP 主 **「我の芙宁娜」**。
 
-Flash Download Tool下载地址 https://www.espressif.com.cn/zh-hans/tools-type/flash-download-tools  配合bin文件进行烧录使用
+## 固件版本
 
-如果的好的建议或者需求可以发送邮件至loveFurinaO@outlook.com
+| 方式 | 特点 | 获取位置 |
+| --- | --- | --- |
+| **C / ESP-IDF（推荐）** | 网页加载、上传文件比 Python 版快约 10 倍，稳定性更高；最新为 **v5.4.0** | [Releases](https://github.com/Furina-main/ESP32-E-ink-screen/releases) |
+| MicroPython | 基于 MicroPython 1.24.1（LOLIN_C3_MINI 底包）运行本仓库 `ESP32 - c3/` 下的 Python 代码 | 仓库 `ESP32 - c3/` 目录，或 Release 的 `esp32-python.zip` |
 
-代码完全开源，可以选择自己进行更改，接线图也会放在这里。
+**最新发布 v5.4.0**（Flash / NOFlash 两个完整整包，烧录地址均为 `0x0`）：
 
-注意：ESP32C3服务器打开时需要在常驻模式点按BOOT，一次不行就在点击一次，直到亮起蓝色LED，睡眠模式需要重启一次在5S内点击BOOT唤醒服务器模式，在网页的时候30S没有操作会自动关闭服务器，节省电量
+- **连上热点自动打开后台**：手机连上徽章热点后，系统会自动弹出 `http://192.168.4.1/` 后台页面（只劫持系统联网探测域名，不影响正常上网）。
+- 播放列表快速连点不再闪回；图库 / 播放列表「展开全部」按钮修复；播放列表缩略图显示不全修复；「关于」页版本号更新为 v5.4.0。
+- 板上有外挂 SPI NOR 芯片选 **Flash** 版；没焊外挂选 **NOFlash** 版（省约 36 KB Flash、约 66 KB 运行内存）。
 
+历史版本与 3D 外壳文件都在同一个 [Release](https://github.com/Furina-main/ESP32-E-ink-screen/releases) 中；仓库根目录的 `esp32c3-badge-merged.bin` 为早期 V2.0.0 合并固件备份。
 
+## 烧录
+
+1. 下载 Release 中的完整整包 `.bin`，**烧录地址填 `0x0`**。
+2. 工具任选：
+   - 网页版：<https://espressif.github.io/esptool-js/>
+   - 官方 Flash Download Tool：<https://www.espressif.com.cn/zh-hans/tools-type/flash-download-tools>
+   - 命令行：`python -m esptool --chip esp32c3 -p COM3 -b 460800 write-flash 0x0 esp32c3-idf-v5.4.0-Flash.bin`
+3. 端口注意：板子通过 ESP32-C3 自带的 USB-JTAG/串口连接电脑；如果端口列表里有多个串口，选 “USB JTAG/serial debug unit” 这一项，选成 CH340 / WebUSB 可能识别不到设备。
+4. MicroPython 版：先刷 [LOLIN_C3_MINI 的 MicroPython 1.24.1 底包](https://www.micropython.org/download/LOLIN_C3_MINI/)（该下载页已停止更新），再 `pip install mpremote`，用 mpremote 把 `ESP32 - c3/` 或 `esp32-python.zip` 里的文件上传到板子。
+
+## 使用说明
+
+- 热点名称：**「芙宁娜的徽章」**，浏览器访问 **`http://192.168.4.1/`**（v5.4.0 起一般会自动弹出）。
+- 进入 Web 服务器模式：常驻模式下点按 BOOT 键，一次不行再按一次，直到蓝色 LED 亮起；睡眠模式下重启后在 5 秒内点按 BOOT；网页 30 秒无操作会自动关闭服务器以省电。
+- 屏幕批次支持 A0 / A1（默认 A0，可在 `www/screen_config.json` 的 `hardware.epd_revision` 中切换）；若屏幕上下错位，换另一个批次即可。
+
+## 目录结构
+
+| 路径 | 说明 |
+| --- | --- |
+| `ESP32 - c3/` | MicroPython 源码：`boot.py`、`main.py`、`server.py`、`hardware.py`、`webedit.py`、`extmem.py`、`microdot.py`、`www/`、`说明文档.txt` |
+| `esp32c3-badge-merged.bin` | 早期 V2.0.0 合并固件备份（烧录地址 `0x0`） |
+| `LICENSE` | 开源协议 |
+| `README.md` | 本文件 |
+
+ESP-IDF（C 固件）工程仍在优化中，暂未上传源码；固件以 [Releases](https://github.com/Furina-main/ESP32-E-ink-screen/releases) 附件形式发布。
+
+## 接线图
 
 <img width="3560" height="2940" alt="接线图" src="https://github.com/user-attachments/assets/3a549706-2cf3-4350-976a-055be0cea19a" />
 
+## 实物与界面预览
 
+<img width="1920" height="1080" alt="实物" src="https://github.com/user-attachments/assets/f938cabe-5b21-4635-8c15-dc4e11c9668e" />
+<img width="2538" height="1263" alt="界面预览" src="https://github.com/user-attachments/assets/84316837-d7ed-48d2-9f54-e7ebc0cae201" />
+<img width="2557" height="1276" alt="界面预览" src="https://github.com/user-attachments/assets/7f3c3d3e-1242-4fea-a5f0-92245fa57694" />
+<img width="2539" height="1252" alt="界面预览" src="https://github.com/user-attachments/assets/38beb718-7e71-4240-b24e-c84de526d020" />
 
-下附实际做好后的实际图片
+## 反馈与联系
 
-<img width="1920" height="1080" alt="微信图片_20261118192647_85_77" src="https://github.com/user-attachments/assets/f938cabe-5b21-4635-8c15-dc4e11c9668e" />
-<img width="2538" height="1263" alt="image" src="https://github.com/user-attachments/assets/84316837-d7ed-48d2-9f54-e7ebc0cae201" />
-<img width="2557" height="1276" alt="image" src="https://github.com/user-attachments/assets/7f3c3d3e-1242-4fea-a5f0-92245fa57694" />
-<img width="2539" height="1252" alt="image" src="https://github.com/user-attachments/assets/38beb718-7e71-4240-b24e-c84de526d020" />
-
-
-
-
-
-
-
+- 邮箱：**loveFurinaO@outlook.com**
+- B 站：UP 主 **「我の芙宁娜」**
+- 代码完全开源，欢迎自行修改；有好的建议或需求也欢迎联系。
