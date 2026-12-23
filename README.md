@@ -8,17 +8,18 @@
 
 | 方式 | 特点 | 获取位置 |
 | --- | --- | --- |
-| **C / ESP-IDF（推荐）** | 网页加载、上传文件比 Python 版快约 10 倍，稳定性更高；最新为 **v5.4.10** | [Releases](https://github.com/Furina-main/ESP32-E-ink-screen/releases) |
+| **C / ESP-IDF（推荐）** | 网页加载、上传文件比 Python 版快约 10 倍，稳定性更高；最新为 **v5.4.11** | [Releases](https://github.com/Furina-main/ESP32-E-ink-screen/releases) |
 | MicroPython | 基于 MicroPython 1.24.1（LOLIN_C3_MINI 底包）运行本仓库 `ESP32 - c3/` 下的 Python 代码 | 仓库 `ESP32 - c3/` 目录，或 Release 的 `esp32-python.zip` |
 
-**最新发布 v5.4.10**（Flash / NOFlash 两个完整整包，烧录地址均为 `0x0`）：
+**最新发布 v5.4.11**（Flash / NOFlash 两个完整整包，烧录地址均为 `0x0`）：
 
 - **强制门户（Captive Portal）修复**：v5.4.2 起手机连上热点后自动弹出 `http://192.168.4.1/` 后台页面；v5.4.3 修复手机打开后台页面无样式 / 刷新失败（httpd socket 耗尽）的问题。
 - **WiFi 与外挂 Flash 稳定性**：v5.4.5–v5.4.9 修复共享 SPI 总线上外挂 Flash 的采样偏移问题（先改 GPIO bit-bang，再切回硬件 SPI2 + 弱驱动），图库缩略图不再花屏，外挂读取速度提升约 6–7 倍；图库缩略图改为设备端 1/4 缩略图 + ETag 缓存（v5.4.7），外挂下载增加 ETag 缓存。
 - **不同外挂 Flash 兼容性**（v5.4.10）：未知 JEDEC 厂商 ID / 容量码不再直接拒收，修正 JEDEC 容量表（Zbit 16 MB 芯片正确识别为 16.0 MB），3 字节寻址 16 MB 上限；支持标准 SPI NOR（4 KB 扇区擦除），大小可通过 `hardware.json` 的 `ext_size_mb` 配置。
+- **文件管理器精简与自动化**（v5.4.11）：删除与自动机制重复的手动按钮（立即备份 / 重建外挂目录 / 恢复配置 / 恢复内置图片 / 覆盖已有 / 显示内置存储 / 内外切换），打开页面自动刷新、自动初始化与重建外挂目录、自动校验图片，上传默认按扩展名自动选择位置；所有失败提示都带服务器返回的具体原因。
 - 板上有外挂 SPI NOR 芯片选 **Flash** 版；没焊外挂选 **NOFlash** 版（省约 36 KB Flash、约 66 KB 运行内存）。
 
-历史版本（v2.0.0 – v5.4.10）与 3D 外壳文件见 [Releases](https://github.com/Furina-main/ESP32-E-ink-screen/releases)；仓库根目录的 `esp32c3-badge-merged.bin` 为早期 V2.0.0 合并固件备份。
+历史版本（v2.0.0 – v5.4.11）与 3D 外壳文件见 [Releases](https://github.com/Furina-main/ESP32-E-ink-screen/releases)；仓库根目录的 `esp32c3-badge-merged.bin` 为早期 V2.0.0 合并固件备份。
 
 ## 烧录
 
@@ -26,7 +27,7 @@
 2. 工具任选：
    - 网页版：<https://espressif.github.io/esptool-js/>
    - 官方 Flash Download Tool：<https://www.espressif.com.cn/zh-hans/tools-type/flash-download-tools>
-   - 命令行：`python -m esptool --chip esp32c3 -p COM3 -b 460800 write-flash 0x0 esp32c3-idf-v5.4.10-Flash.bin`
+   - 命令行：`python -m esptool --chip esp32c3 -p COM3 -b 460800 write-flash 0x0 esp32c3-idf-v5.4.11-Flash.bin`
 3. 端口注意：板子通过 ESP32-C3 自带的 USB-JTAG/串口连接电脑；如果端口列表里有多个串口，选 “USB JTAG/serial debug unit” 这一项，选成 CH340 / WebUSB 可能识别不到设备。
 4. MicroPython 版：先刷 [LOLIN_C3_MINI 的 MicroPython 1.24.1 底包](https://www.micropython.org/download/LOLIN_C3_MINI/)（该下载页已停止更新），再 `pip install mpremote`，用 mpremote 把 `ESP32 - c3/` 或 `esp32-python.zip` 里的文件上传到板子。
 
