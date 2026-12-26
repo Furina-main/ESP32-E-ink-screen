@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1780" height="1470" viewBox="0 0 1780 1470">
+<rect width="1780" height="1470" fill="#f2f5f8"/>
+<text x="60" y="74" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="40" font-weight="bold" fill="#1f2328" text-anchor="start" opacity="1.0">ESP32-C3 四色墨水屏徽章 · 接线图</text>
+<text x="60" y="110" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="19" font-weight="normal" fill="#6e7781" text-anchor="start" opacity="1.0">依据 ESP32-C3 引脚表绘制；墨水屏（只写，无 DO）与外挂 SPI Flash 共用 SCK/MOSI 总线，片选各自独立；逻辑电平 3.3 V</text>
+<rect x="380" y="180" width="400" height="1020" rx="16" fill="#ffffff" stroke="#30363d" stroke-width="2.5" opacity="1.0"/>
+<text x="406" y="226" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="27" font-weight="bold" fill="#1f2328" text-anchor="start" opacity="1.0">ESP32-C3</text>
+<text x="406" y="256" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" font-weight="normal" fill="#6e7781" text-anchor="start" opacity="1.0">ESP32-C3FH4 · 4 MB Flash · 3.3 V 逻辑</text>
+<line x1="400" y1="276" x2="760" y2="276" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="762" y="306" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="19" font-weight="bold" fill="#d1242f" text-anchor="end" opacity="1.0">3V3</text>
+<rect x="773.0" y="293.0" width="14" height="14" rx="3" fill="#d1242f" stroke="#ffffff" stroke-width="2"/>
+<text x="762" y="351" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="19" font-weight="bold" fill="#57606a" text-anchor="end" opacity="1.0">GND</text>
+<rect x="773.0" y="338.0" width="14" height="14" rx="3" fill="#57606a" stroke="#ffffff" stroke-width="2"/>
+<text x="762" y="396" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="19" font-weight="bold" fill="#0969da" text-anchor="end" opacity="1.0">GPIO4</text>
+<rect x="773.0" y="383.0" width="14" height="14" rx="3" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
+<text x="762" y="441" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="19" font-weight="bold" fill="#0969da" text-anchor="end" opacity="1.0">GPIO6</text>
+<rect x="773.0" y="428.0" width="14" height="14" rx="3" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
+<text x="762" y="486" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="19" font-weight="bold" fill="#0969da" text-anchor="end" opacity="1.0">GPIO5</text>
+<rect x="773.0" y="473.0" width="14" height="14" rx="3" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
+<text x="762" y="531" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="19" font-weight="bold" fill="#8250df" text-anchor="end" opacity="1.0">GPIO10</text>
+<rect x="773.0" y="518.0" width="14" height="14" rx="3" fill="#8250df" stroke="#ffffff" stroke-width="2"/>
+<text x="762" y="576" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="19" font-weight="bold" fill="#8250df" text-anchor="end" opacity="1.0">GPIO3</text>
+<rect x="773.0" y="563.0" width="14" height="14" rx="3" fill="#8250df" stroke="#ffffff" stroke-width="2"/>
+<text x="762" y="621" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="19" font-weight="bold" fill="#8250df" text-anchor="end" opacity="1.0">GPIO20</text>
+<rect x="773.0" y="608.0" width="14" height="14" rx="3" fill="#8250df" stroke="#ffffff" stroke-width="2"/>
+<text x="762" y="666" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="19" font-weight="bold" fill="#8250df" text-anchor="end" opacity="1.0">GPIO21</text>
+<rect x="773.0" y="653.0" width="14" height="14" rx="3" fill="#8250df" stroke="#ffffff" stroke-width="2"/>
+<text x="762" y="1161" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="19" font-weight="bold" fill="#1a7f37" text-anchor="end" opacity="1.0">GPIO7</text>
+<rect x="773.0" y="1148.0" width="14" height="14" rx="3" fill="#1a7f37" stroke="#ffffff" stroke-width="2"/>
+<text x="398" y="726" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="19" font-weight="bold" fill="#bc4c00" text-anchor="start" opacity="1.0">GPIO8</text>
+<rect x="373.0" y="713.0" width="14" height="14" rx="3" fill="#bc4c00" stroke="#ffffff" stroke-width="2"/>
+<text x="398" y="806" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="19" font-weight="bold" fill="#bc4c00" text-anchor="start" opacity="1.0">GPIO9</text>
+<rect x="373.0" y="793.0" width="14" height="14" rx="3" fill="#bc4c00" stroke="#ffffff" stroke-width="2"/>
+<text x="398" y="886" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="19" font-weight="bold" fill="#bc4c00" text-anchor="start" opacity="1.0">GPIO1</text>
+<rect x="373.0" y="873.0" width="14" height="14" rx="3" fill="#bc4c00" stroke="#ffffff" stroke-width="2"/>
+<rect x="1200" y="180" width="360" height="540" rx="16" fill="#ffffff" stroke="#8250df" stroke-width="2.5" opacity="1.0"/>
+<text x="1224" y="222" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="22" font-weight="bold" fill="#1f2328" text-anchor="start" opacity="1.0">4 色墨水屏</text>
+<text x="1224" y="250" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" font-weight="normal" fill="#6e7781" text-anchor="start" opacity="1.0">GDEY042Z98 · 768×552 · 3.3 V</text>
+<text x="1216" y="306" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="19" font-weight="bold" fill="#d1242f" text-anchor="start" opacity="1.0">VCC</text>
+<text x="1292" y="306" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="14" font-weight="normal" fill="#6e7781" text-anchor="start" opacity="1.0">VCC / 3.3V</text>
+<rect x="1193.0" y="293.0" width="14" height="14" rx="3" fill="#d1242f" stroke="#ffffff" stroke-width="2"/>
+<text x="1216" y="351" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="19" font-weight="bold" fill="#57606a" text-anchor="start" opacity="1.0">GND</text>
+<text x="1292" y="351" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="14" font-weight="normal" fill="#6e7781" text-anchor="start" opacity="1.0">GND</text>
+<rect x="1193.0" y="338.0" width="14" height="14" rx="3" fill="#57606a" stroke="#ffffff" stroke-width="2"/>
+<text x="1216" y="396" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="19" font-weight="bold" fill="#0969da" text-anchor="start" opacity="1.0">SCK</text>
+<text x="1292" y="396" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="14" font-weight="normal" fill="#6e7781" text-anchor="start" opacity="1.0">SCK / CLK</text>
+<rect x="1193.0" y="383.0" width="14" height="14" rx="3" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
+<text x="1216" y="441" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="19" font-weight="bold" fill="#0969da" text-anchor="start" opacity="1.0">SDI</text>
+<text x="1292" y="441" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="14" font-weight="normal" fill="#6e7781" text-anchor="start" opacity="1.0">MOSI / DIN</text>
+<rect x="1193.0" y="428.0" width="14" height="14" rx="3" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
+<text x="1216" y="531" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="19" font-weight="bold" fill="#8250df" text-anchor="start" opacity="1.0">CS</text>
+<text x="1292" y="531" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="14" font-weight="normal" fill="#6e7781" text-anchor="start" opacity="1.0">CS / CSB</text>
+<rect x="1193.0" y="518.0" width="14" height="14" rx="3" fill="#8250df" stroke="#ffffff" stroke-width="2"/>
+<text x="1216" y="576" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="19" font-weight="bold" fill="#8250df" text-anchor="start" opacity="1.0">DC</text>
+<text x="1292" y="576" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="14" font-weight="normal" fill="#6e7781" text-anchor="start" opacity="1.0">DC / D/C</text>
+<rect x="1193.0" y="563.0" width="14" height="14" rx="3" fill="#8250df" stroke="#ffffff" stroke-width="2"/>
+<text x="1216" y="621" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="19" font-weight="bold" fill="#8250df" text-anchor="start" opacity="1.0">RST</text>
+<text x="1292" y="621" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="14" font-weight="normal" fill="#6e7781" text-anchor="start" opacity="1.0">RST / RES</text>
+<rect x="1193.0" y="608.0" width="14" height="14" rx="3" fill="#8250df" stroke="#ffffff" stroke-width="2"/>
+<text x="1216" y="666" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="19" font-weight="bold" fill="#8250df" text-anchor="start" opacity="1.0">BUSY</text>
+<text x="1292" y="666" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="14" font-weight="normal" fill="#6e7781" text-anchor="start" opacity="1.0">BUSY（输入）</text>
+<rect x="1193.0" y="653.0" width="14" height="14" rx="3" fill="#8250df" stroke="#ffffff" stroke-width="2"/>
+<rect x="1200" y="800" width="360" height="400" rx="16" fill="#ffffff" stroke="#1a7f37" stroke-width="2.5" opacity="1.0"/>
+<text x="1224" y="842" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="22" font-weight="bold" fill="#1f2328" text-anchor="start" opacity="1.0">外挂 SPI NOR Flash</text>
+<text x="1224" y="870" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" font-weight="normal" fill="#6e7781" text-anchor="start" opacity="1.0">EXS2 / 8 MB · 3.3 V · 可选</text>
+<text x="1216" y="936" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="19" font-weight="bold" fill="#d1242f" text-anchor="start" opacity="1.0">VCC</text>
+<text x="1292" y="936" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="14" font-weight="normal" fill="#6e7781" text-anchor="start" opacity="1.0">VCC / 3.3V</text>
+<rect x="1193.0" y="923.0" width="14" height="14" rx="3" fill="#d1242f" stroke="#ffffff" stroke-width="2"/>
+<text x="1216" y="981" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="19" font-weight="bold" fill="#57606a" text-anchor="start" opacity="1.0">GND</text>
+<text x="1292" y="981" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="14" font-weight="normal" fill="#6e7781" text-anchor="start" opacity="1.0">GND</text>
+<rect x="1193.0" y="968.0" width="14" height="14" rx="3" fill="#57606a" stroke="#ffffff" stroke-width="2"/>
+<text x="1216" y="1026" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="19" font-weight="bold" fill="#0969da" text-anchor="start" opacity="1.0">CLK</text>
+<text x="1292" y="1026" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="14" font-weight="normal" fill="#6e7781" text-anchor="start" opacity="1.0">SCK / CLK</text>
+<rect x="1193.0" y="1013.0" width="14" height="14" rx="3" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
+<text x="1216" y="1071" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="19" font-weight="bold" fill="#0969da" text-anchor="start" opacity="1.0">DI</text>
+<text x="1292" y="1071" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="14" font-weight="normal" fill="#6e7781" text-anchor="start" opacity="1.0">MOSI / DI</text>
+<rect x="1193.0" y="1058.0" width="14" height="14" rx="3" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
+<text x="1216" y="1116" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="19" font-weight="bold" fill="#0969da" text-anchor="start" opacity="1.0">DO</text>
+<text x="1292" y="1116" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="14" font-weight="normal" fill="#6e7781" text-anchor="start" opacity="1.0">MISO / DO</text>
+<rect x="1193.0" y="1103.0" width="14" height="14" rx="3" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
+<text x="1216" y="1161" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="19" font-weight="bold" fill="#1a7f37" text-anchor="start" opacity="1.0">CS</text>
+<text x="1292" y="1161" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="14" font-weight="normal" fill="#6e7781" text-anchor="start" opacity="1.0">CS / CSB</text>
+<rect x="1193.0" y="1148.0" width="14" height="14" rx="3" fill="#1a7f37" stroke="#ffffff" stroke-width="2"/>
+<path d="M 840 300 L 840 930" fill="none" stroke="#d1242f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 858 345 L 858 975" fill="none" stroke="#57606a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 876 390 L 876 1020" fill="none" stroke="#0969da" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 894 435 L 894 1065" fill="none" stroke="#0969da" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 780 480 L 912 480" fill="none" stroke="#ffffff" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 780 480 L 912 480" fill="none" stroke="#0969da" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 792 480 L 801 473.7 L 801 486.3 Z" fill="#0969da"/>
+<path d="M 912 480 L 912 1110" fill="none" stroke="#0969da" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 780 300 L 840 300" fill="none" stroke="#ffffff" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 780 300 L 840 300" fill="none" stroke="#d1242f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 840 300 L 1200 300" fill="none" stroke="#ffffff" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 840 300 L 1200 300" fill="none" stroke="#d1242f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1188 300 L 1179 293.7 L 1179 306.3 Z" fill="#d1242f"/>
+<circle cx="840" cy="300" r="5" fill="#d1242f"/>
+<path d="M 840 930 L 1200 930" fill="none" stroke="#ffffff" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 840 930 L 1200 930" fill="none" stroke="#d1242f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1188 930 L 1179 923.7 L 1179 936.3 Z" fill="#d1242f"/>
+<path d="M 780 345 L 858 345" fill="none" stroke="#ffffff" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 780 345 L 858 345" fill="none" stroke="#57606a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 858 345 L 1200 345" fill="none" stroke="#ffffff" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 858 345 L 1200 345" fill="none" stroke="#57606a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1188 345 L 1179 338.7 L 1179 351.3 Z" fill="#57606a"/>
+<circle cx="858" cy="345" r="5" fill="#57606a"/>
+<path d="M 858 975 L 1200 975" fill="none" stroke="#ffffff" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 858 975 L 1200 975" fill="none" stroke="#57606a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1188 975 L 1179 968.7 L 1179 981.3 Z" fill="#57606a"/>
+<path d="M 780 390 L 876 390" fill="none" stroke="#ffffff" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 780 390 L 876 390" fill="none" stroke="#0969da" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 876 390 L 1200 390" fill="none" stroke="#ffffff" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 876 390 L 1200 390" fill="none" stroke="#0969da" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1188 390 L 1179 383.7 L 1179 396.3 Z" fill="#0969da"/>
+<circle cx="876" cy="390" r="5" fill="#0969da"/>
+<path d="M 876 1020 L 1200 1020" fill="none" stroke="#ffffff" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 876 1020 L 1200 1020" fill="none" stroke="#0969da" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1188 1020 L 1179 1013.7 L 1179 1026.3 Z" fill="#0969da"/>
+<path d="M 780 435 L 894 435" fill="none" stroke="#ffffff" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 780 435 L 894 435" fill="none" stroke="#0969da" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 894 435 L 1200 435" fill="none" stroke="#ffffff" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 894 435 L 1200 435" fill="none" stroke="#0969da" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1188 435 L 1179 428.7 L 1179 441.3 Z" fill="#0969da"/>
+<circle cx="894" cy="435" r="5" fill="#0969da"/>
+<path d="M 894 1065 L 1200 1065" fill="none" stroke="#ffffff" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 894 1065 L 1200 1065" fill="none" stroke="#0969da" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1188 1065 L 1179 1058.7 L 1179 1071.3 Z" fill="#0969da"/>
+<path d="M 912 1110 L 1200 1110" fill="none" stroke="#ffffff" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 912 1110 L 1200 1110" fill="none" stroke="#0969da" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 780 525 L 1200 525" fill="none" stroke="#ffffff" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 780 525 L 1200 525" fill="none" stroke="#8250df" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1188 525 L 1179 518.7 L 1179 531.3 Z" fill="#8250df"/>
+<path d="M 780 570 L 1200 570" fill="none" stroke="#ffffff" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 780 570 L 1200 570" fill="none" stroke="#8250df" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1188 570 L 1179 563.7 L 1179 576.3 Z" fill="#8250df"/>
+<path d="M 780 615 L 1200 615" fill="none" stroke="#ffffff" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 780 615 L 1200 615" fill="none" stroke="#8250df" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1188 615 L 1179 608.7 L 1179 621.3 Z" fill="#8250df"/>
+<path d="M 1200 660 L 790 660" fill="none" stroke="#ffffff" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1200 660 L 790 660" fill="none" stroke="#8250df" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 792 660 L 801 653.7 L 801 666.3 Z" fill="#8250df"/>
+<path d="M 780 1155 L 1200 1155" fill="none" stroke="#ffffff" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 780 1155 L 1200 1155" fill="none" stroke="#1a7f37" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1188 1155 L 1179 1148.7 L 1179 1161.3 Z" fill="#1a7f37"/>
+<line x1="400" y1="960" x2="760" y2="960" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="406" y="1000" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="16" font-weight="bold" fill="#1f2328" text-anchor="start" opacity="1.0">芯片与供电</text>
+<text x="406" y="1030" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="14" font-weight="normal" fill="#6e7781" text-anchor="start" opacity="1.0">ESP32-C3FH4 · RISC-V 160 MHz · 400 KB SRAM</text>
+<text x="406" y="1056" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="14" font-weight="normal" fill="#6e7781" text-anchor="start" opacity="1.0">4 MB 片内 Flash（DIO / 80 MHz）</text>
+<text x="406" y="1082" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="14" font-weight="normal" fill="#6e7781" text-anchor="start" opacity="1.0">USB 5 V 供电，板载 3.3 V LDO</text>
+<text x="406" y="1108" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="14" font-weight="normal" fill="#6e7781" text-anchor="start" opacity="1.0">深睡时 USB 会掉电，串口需重新枚举</text>
+<text x="406" y="1134" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="14" font-weight="normal" fill="#6e7781" text-anchor="start" opacity="1.0">GPIO8 LED、GPIO9 BOOT 为板载，无需外接</text>
+<text x="315" y="714" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" font-weight="bold" fill="#1f2328" text-anchor="end" opacity="1.0">板载 LED</text>
+<text x="315" y="736" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="12" font-weight="normal" fill="#6e7781" text-anchor="end" opacity="1.0">无需接线</text>
+<path d="M 380 720 L 330 720" fill="none" stroke="#bc4c00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6"/>
+<circle cx="330" cy="720" r="3" fill="#bc4c00"/>
+<text x="315" y="784" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" font-weight="bold" fill="#1f2328" text-anchor="end" opacity="1.0">板载 BOOT 键</text>
+<text x="315" y="806" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="12" font-weight="normal" fill="#6e7781" text-anchor="end" opacity="1.0">无需接线</text>
+<path d="M 380 800 L 330 800" fill="none" stroke="#bc4c00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6"/>
+<circle cx="330" cy="800" r="3" fill="#bc4c00"/>
+<text x="315" y="846" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" font-weight="bold" fill="#1f2328" text-anchor="end" opacity="1.0">下一张键（可选）</text>
+<path d="M 205 880 L 205 892" fill="none" stroke="#bc4c00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="189" y1="892" x2="221" y2="892" stroke="#bc4c00" stroke-width="3"/>
+<line x1="195" y1="900" x2="215" y2="900" stroke="#bc4c00" stroke-width="3"/>
+<line x1="201" y1="908" x2="209" y2="908" stroke="#bc4c00" stroke-width="3"/>
+<path d="M 205 880 L 238 880" fill="none" stroke="#bc4c00" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="242" cy="880" r="4" fill="#bc4c00"/><circle cx="282" cy="880" r="4" fill="#bc4c00"/>
+<line x1="242" y1="867" x2="282" y2="867" stroke="#bc4c00" stroke-width="3"/>
+<line x1="262" y1="867" x2="262" y2="853" stroke="#bc4c00" stroke-width="3"/>
+<path d="M 282 880 L 380 880" fill="none" stroke="#bc4c00" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="243" y="926" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="12" font-weight="normal" fill="#6e7781" text-anchor="start" opacity="1.0">另一端接 GND</text>
+<text x="90" y="926" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="12" font-weight="normal" fill="#6e7781" text-anchor="start" opacity="1.0">v5.3.5 新增，可关闭</text>
+<rect x="60" y="1235" width="1660" height="215" rx="16" fill="#ffffff" stroke="#d0d7de" stroke-width="2" opacity="1.0"/>
+<text x="84" y="1272" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="19" font-weight="bold" fill="#1f2328" text-anchor="start" opacity="1.0">图例与说明</text>
+<text x="1696" y="1272" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="14" font-weight="normal" fill="#6e7781" text-anchor="end" opacity="1.0">对应固件 v5.3.5（Flash / NOFlash 通用）</text>
+<path d="M 90 1300 L 124 1300" fill="none" stroke="#d1242f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="134" y="1306" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" font-weight="normal" fill="#1f2328" text-anchor="start" opacity="1.0">3.3 V 电源</text>
+<path d="M 300 1300 L 334 1300" fill="none" stroke="#57606a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="344" y="1306" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" font-weight="normal" fill="#1f2328" text-anchor="start" opacity="1.0">GND 地</text>
+<path d="M 520 1300 L 554 1300" fill="none" stroke="#0969da" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="564" y="1306" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" font-weight="normal" fill="#1f2328" text-anchor="start" opacity="1.0">SPI 总线（SCK/MOSI 共用，MISO 仅外挂 Flash）</text>
+<path d="M 1080 1300 L 1114 1300" fill="none" stroke="#8250df" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1124" y="1306" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" font-weight="normal" fill="#1f2328" text-anchor="start" opacity="1.0">墨水屏控制线</text>
+<path d="M 1330 1300 L 1364 1300" fill="none" stroke="#1a7f37" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1374" y="1306" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" font-weight="normal" fill="#1f2328" text-anchor="start" opacity="1.0">Flash 片选</text>
+<path d="M 1530 1300 L 1564 1300" fill="none" stroke="#bc4c00" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1574" y="1306" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" font-weight="normal" fill="#1f2328" text-anchor="start" opacity="1.0">按键 / LED</text>
+<text x="84" y="1338" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="14" font-weight="normal" fill="#424a53" text-anchor="start" opacity="1.0">1. 墨水屏与外挂 Flash 共用 SCK(GPIO4)、MOSI(GPIO6)；MISO(GPIO5) 只接外挂 Flash 的 DO。片选分开：屏幕 GPIO10，Flash GPIO7。</text>
+<text x="84" y="1363" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="14" font-weight="normal" fill="#424a53" text-anchor="start" opacity="1.0">2. 墨水屏引脚：VCC、GND、SCK、SDI、CS、DC、RST、BUSY，没有 DO/SDO/MISO 引脚。外挂 Flash 没焊时请烧 NOFlash 固件，界面会自动隐藏外挂功能。</text>
+<text x="84" y="1388" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="14" font-weight="normal" fill="#424a53" text-anchor="start" opacity="1.0">3. GPIO1 是 v5.3.5 的「下一张」键，可用 hardware.btn_next 改脚或设 0 关闭；深睡唤醒只支持 GPIO0–5，BOOT(GPIO9) 深睡时不能唤醒。</text>
+<text x="84" y="1413" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="14" font-weight="normal" fill="#424a53" text-anchor="start" opacity="1.0">4. 板载 LED 为低电平点亮，无需外接；若要外接指示灯：3V3 → 1 kΩ → LED 正极，负极接 GPIO8。所有模块一律 3.3 V，禁止接 5 V。</text>
+</svg>
