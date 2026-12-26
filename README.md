@@ -54,7 +54,7 @@ ESP-IDF（C 固件）工程仍在优化中，暂未上传源码；固件以 [Rel
 
 <img width="3560" height="2940" alt="接线图" src="docs/接线图.png" />
 
-矢量源文件：[docs/接线图.svg](docs/接线图.svg)。墨水瓶为只写接口，没有 DO/SDO/MISO 引脚（GPIO5 仅接外挂 Flash 的 DO）。
+矢量源文件：[docs/接线图.svg](docs/接线图.svg)。墨水屏为只写接口，没有 DO/SDO/MISO 引脚（GPIO5 仅接外挂 Flash 的 DO）。
 
 ## 实物与界面预览
 
